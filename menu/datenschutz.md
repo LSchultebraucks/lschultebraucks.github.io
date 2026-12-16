@@ -39,6 +39,11 @@ Diese Website und die Link-Seite von Oathbreak Studios enthalten einfache Links 
 YouTube, TikTok und Instagram. Daten werden an diese Plattformen erst übertragen, wenn Sie einen Link anklicken;
 dort gelten deren Datenschutzbestimmungen.
 
+In den Profilen von Oathbreak Studios steht ein Kurzlink von TinyURL (TinyURL LLC, USA). Wer ihn anklickt, wird
+über deren Server auf diese Website weitergeleitet; dabei verarbeitet TinyURL die IP-Adresse und Angaben zum
+Browser nach eigenen Bestimmungen ([TinyURL Privacy Policy](https://tinyurl.com/app/privacy-policy)). Die
+Link-Seite ist auch direkt erreichbar: [lasseschultebraucks.com/oathbreak/]({{ '/oathbreak/' | relative_url }}).
+
 Für die Kanäle von Oathbreak Studios auf YouTube, TikTok und Instagram bin ich gemeinsam mit dem jeweiligen
 Betreiber verantwortlich, soweit die Plattform mir Statistiken (z. B. Aufrufe, Reichweite) bereitstellt. Diese
 erhalte ich nur in zusammengefasster Form. Betreiber: Google Ireland Limited (YouTube), TikTok Technology Limited
